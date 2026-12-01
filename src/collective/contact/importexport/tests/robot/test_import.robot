@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation  Import of contacts with the pipeline of the configuration registry (execute-contact-pipeline view).
-...            Version-independent: Plone selectors are in ui_plone*.robot.
+...            Plone selectors are in ui_plone6.robot.
 Resource  importexport.robot
 Test Setup  Open a manager browser
 Test Teardown  Close all browsers

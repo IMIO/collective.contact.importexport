@@ -1,9 +1,8 @@
 *** Settings ***
-Documentation  collective.contact.importexport keywords, built on the ui_plone${PLONE_MAJOR}.robot keywords.
-...            Robot Framework 3 syntax (shared with the Plone 4.3 environment).
+Documentation  collective.contact.importexport keywords, built on the ui_plone6.robot keywords.
 ...            Fixture: collective.contact.core test data (mydirectory) and the default registry pipeline.
 ...            The registry record edit form (z3c.form ids) is the same in Plone 4 and 6.
-Resource  ui_plone${PLONE_MAJOR}.robot
+Resource  ui_plone6.robot
 Library  OperatingSystem
 Library  String
 
